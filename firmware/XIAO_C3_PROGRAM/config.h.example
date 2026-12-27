@@ -1,0 +1,16 @@
+#pragma once
+
+// Sensor ID:
+// 1 - Front Left
+// 2 - Front Right
+// 3 - Rear Left
+// 4 - Rear Right
+
+constexpr uint16_t SENSOR_ID = 1;
+
+// WiFi credentials
+const char SSID[] = "YOUR_WIFI_SSID";
+const char PASSWORD[] = "YOUR_WIFI_PASSWORD";
+
+// IPv4 address of the computer running ROS 2
+const IPAddress PC_IP(192, 168, 1, 100);

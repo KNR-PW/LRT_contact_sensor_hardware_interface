@@ -1,0 +1,8 @@
+# Local sensor configuration and WiFi credentials
+config.h
+
+# Arduino build files
+build/
+*.bin
+*.elf
+*.map
